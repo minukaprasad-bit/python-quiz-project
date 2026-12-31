@@ -56,23 +56,37 @@ else:
     print("Correct answer: Seven\n")
 
 
+print("Question 4: What does CPU stand for?")
+answer4 = input("Your answer: ")
+
+if answer4.strip().lower() == "central processing unit":
+    print("Correct answer!\n")
+    score += 1
+else:
+    print("Incorrect answer!")
+    print("Correct answer: Central Processing Unit\n")
+
+
+
 
 print("====================================")
 print("             QUIZ RESULTS")
 print("====================================")
 
 print("Player Name:", player_name)
-print("Final Score:", score, "/ 3")
+print("Final Score:", score, "/ 4")
 
 
-if score == 3:
-    print("Excellent! You got all answers correct!")
+if score == 4:
+    print("Excellent! Perfect score!")
+elif score == 3:
+    print("Very good! Great performance!")
 elif score == 2:
-    print("Very good! You did a great job!")
+    print("Good job! Keep practicing!")
 elif score == 1:
-    print("Good effort! Keep practicing!")
+    print("Keep learning and improving!")
 else:
-    print("Better luck next time! Keep learning!")
+    print("Better luck next time!")
 
 print("====================================")
 print("         THANK YOU FOR PLAYING")
