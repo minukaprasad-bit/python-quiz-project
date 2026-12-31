@@ -14,7 +14,7 @@ print("====================================")
 player_name = input("Enter your name: ")
 
 print("\nHello", player_name + "!")
-print("Welcome to the quiz. Answer all 3 questions.\n")
+print("Welcome to the quiz. Answer all 4 questions.\n")
 
 
 score = 0
